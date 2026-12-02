@@ -21,12 +21,12 @@
     "@sentry/node-cpu-profiler": true
   },
   "dependencies": {
-    "@sentry/node": "^11.17.0",
-    "@sentry/profiling-node": "^11.17.0",
+    "@sentry/node": "^11.18.0",
+    "@sentry/profiling-node": "^11.18.0",
     "axios": "^1.21.1",
     "chalk": "^4.1.2",
     "discord.js": "^14.28.1",
-    "humanize-duration": "^3.35.1",
+    "humanize-duration": "^3.36.0",
     "moment": "^2.31.0",
     "mysql2": "^3.24.6",
     "nodemailer": "^10.6.1",

@@ -1,17 +1,12 @@
-/**
- * Generates a random 16 character password.
- * 
- * @returns {String}
- */
+const crypto = require("node:crypto");
+const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890";
 
-const { randomInt } = require("crypto");
-
+/** @returns {string} A random 16-character password or redeem code. */
 module.exports = function () {
-    const CAPSNUM = "ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890";
     let password = "";
 
     for (let i = 0; i < 16; i++) {
-        password += CAPSNUM[randomInt(CAPSNUM.length)];
+        password += alphabet[crypto.randomInt(alphabet.length)];
     }
 
     return password;

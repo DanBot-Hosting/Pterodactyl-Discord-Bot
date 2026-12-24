@@ -21,8 +21,8 @@
     "@sentry/node-cpu-profiler": true
   },
   "dependencies": {
-    "@sentry/node": "^11.27.0",
-    "@sentry/profiling-node": "^11.27.0",
+    "@sentry/node": "^11.28.0",
+    "@sentry/profiling-node": "^11.28.0",
     "axios": "^1.22.0",
     "chalk": "^4.1.2",
     "discord.js": "^14.28.1",

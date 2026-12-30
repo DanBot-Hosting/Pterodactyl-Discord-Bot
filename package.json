@@ -21,11 +21,11 @@
     "@sentry/node-cpu-profiler": true
   },
   "dependencies": {
-    "@sentry/node": "^11.28.0",
-    "@sentry/profiling-node": "^11.28.0",
-    "axios": "^1.22.0",
+    "@sentry/node": "^11.29.0",
+    "@sentry/profiling-node": "^11.29.0",
+    "axios": "^1.23.0",
     "chalk": "^4.1.2",
-    "discord.js": "^14.28.1",
+    "discord.js": "^14.29.0",
     "humanize-duration": "^3.36.1",
     "moment": "^2.31.0",
     "mysql2": "^3.27.0",
